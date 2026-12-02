@@ -1,5 +1,5 @@
 ll_env/
-__pycache__/
-*.py[cod]
 db.sqlite3
+__pycache__/
 .env
+staticfiles/
